@@ -1,0 +1,22 @@
+{
+  "name": "@monorepo/services",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+
+
+
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "dotenv-cli": "^11.0.0"
+  }
+}

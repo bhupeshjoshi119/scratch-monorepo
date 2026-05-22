@@ -1,0 +1,7 @@
+packages:
+  - "app/*"
+  - "common/*"
+
+onlyBuiltDependencies:
+  - "@swc/core"
+  - "esbuild"

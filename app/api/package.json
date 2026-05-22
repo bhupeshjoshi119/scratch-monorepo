@@ -1,0 +1,28 @@
+{
+  "name": "@repo/api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "dotenv -- tsx watch ./index.ts"
+  },
+  "devDependencies": {
+    "@swc/core": "^1.15.8",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.15.3",
+    "dotenv-cli": "^11.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@monorepo/services": "workspace:*",
+    "@scalar/express-api-reference": "^0.8.30",
+    "cors": "^2.8.5",
+    "express": "^5.2.1"
+  }
+}
+
+
